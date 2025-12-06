@@ -1,0 +1,16 @@
+package org.example.rideshare.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.Data;
+
+@Data
+public class CreateRideRequest {
+
+    @NotBlank(message = "Pickup location is required")
+    private String pickupLocation;
+
+    @NotBlank(message = "Drop location is required")
+    private String dropLocation;
+}
+
+
